@@ -26,3 +26,8 @@ Local HQ is the operational command center for DSRV work. It supports:
 ### DSRV Platform
 
 The broader DSRV platform includes internal and external product surfaces for dashboards, customer workflows, intelligence tools, and operational systems.
+
+## System Verticals & JEV
+
+- [System Verticals Overview](./SYSTEM-VERTICALS.md) - High-level map of Graphify, JEV, OpenClaw Heartbeat, Reviews/QA, Inverse/D1, Cron Jobs, Local HQ, Stability ECI, Langfuse OTel, Pharma RAG, and Watchdogs.
+- [JEV Decision System README](./JEV-README.md) - How JEV is structured, gated, and run under the `$50` throughput pilot (`TM-112826-001`).
