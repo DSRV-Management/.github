@@ -27,9 +27,13 @@ This repo has no screen of its own. It holds Markdown, and GitHub controls the l
 
 Principles 1 to 3 describe the current profile. Principles 4 to 6 are guidance for new text. The profile has no links today.
 
-## Failure behavior
+## Rules for public text
 
-This repo has no automated checks of its own, so mistakes can be quiet. A reader may be the first to find a broken link, stale sentence or misplaced file.
+- Everything here is public. Write only what you would tell any stranger.
+- Leave out secrets, personal data, customer names and internal operating detail.
+- Do not claim a certification, approval or compliance status.
+- Change the reporting contact in `docs/SECURITY.md` only when the organization owner confirms it.
+- Keep `docs/SECURITY.md` about reporting only, because readers of other repos may see it.
 
 ## Checking a change
 
@@ -46,11 +50,4 @@ Then check by eye:
 - Preview the changed file on GitHub at the branch, including on a narrow screen.
 - Open every link while signed out.
 - If a platform description changed, compare `README.md` with `profile/README.md`.
-- Read the diff using the public-content rules in `docs/SECURITY.md`.
-
-`AGENTS.md` says documentation-only changes need no CI, and this repo has no workflow files.
-
-## Open questions
-
-- Is there an agreed glossary for product names and short forms?
-- Should the `AGENTS.md` lint command include `docs/`?
+- Read the full diff against the rules above.

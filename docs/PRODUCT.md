@@ -28,22 +28,8 @@ Tell a visitor what DSRV builds and how its work is reviewed. `profile/README.md
 ## What it is not
 
 - Not a product, a status page or a runbook.
-- Not the rulebook for every DSRV repo. `profile/README.md` states shared principles, but nothing in this repo enforces them elsewhere.
-- Not a home for generated graph output. `.gitignore` excludes `graphify-out/` and `graphify-pilot/`.
+- Not the rulebook for every DSRV repo. Each repo keeps its own rules.
 
 ## Status
 
-Public. The profile text dates from 2026-06-10 (git history).
-
-## Where the files disagree
-
-- `AGENTS.md` lists `graphify-out/` and `graphify-pilot/` as contents. Neither is tracked, and `.gitignore` excludes both.
-- `AGENTS.md` and `CHANGELOG.md` call the repo `dsrv-org-profile`. Its GitHub name is `.github`.
-- `profile/README.md` says "DSRV Stability / ECI". The root `README.md` says "DSRV Stability".
-- `CHANGELOG.md` says it records all notable changes, but lists only the first commit.
-
-## Open questions
-
-- Who is the profile mainly for: customers, partners, or people joining the work?
-- Should the platform list live in one file? It is now kept by hand in both READMEs.
-- Who reviews the profile for accuracy, and how often?
+Public. The profile text dates from 2026-06-10.
