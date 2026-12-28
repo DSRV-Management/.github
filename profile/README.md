@@ -16,6 +16,15 @@ Our engineering model combines:
 - Pull request review discipline
 - Clear approval gates before production changes
 
+## Factory Stack Overview (2-Min Video)
+
+Watch a 2-minute public overview of how DSRV turns AI agents into a governed, auditable software factory (`L0-L3` SOP inheritance, isolated worktree builds, independent exact-commit QA, and human-owned release gates):
+
+[![Watch the DSRV Factory Stack 2-Minute Overview](https://raw.githubusercontent.com/DSRV-Management/.github/main/assets/video/dsrv-factory-stack-poster.png)](https://github.com/DSRV-Management/.github/blob/main/assets/video/dsrv-factory-stack-overview-1080p.mp4)
+
+- **Watch / download MP4 (1080p, 2m 02s, with audio):** [dsrv-factory-stack-overview-1080p.mp4](https://github.com/DSRV-Management/.github/blob/main/assets/video/dsrv-factory-stack-overview-1080p.mp4)
+- **Read the chapter guide & architecture summary:** [docs/FACTORY-STACK.md](https://github.com/DSRV-Management/.github/blob/main/docs/FACTORY-STACK.md)
+
 ## Core platforms
 
 ### DSRV Stability / ECI

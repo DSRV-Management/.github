@@ -1,3 +1,11 @@
+# DSRV Management - Organization Profile & Stack Overview
+
+[![Watch the DSRV Factory Stack 2-Minute Overview](assets/video/dsrv-factory-stack-poster.png)](assets/video/dsrv-factory-stack-overview-1080p.mp4)
+
+- **2-Minute Factory Stack Video (1080p MP4 with audio):** [assets/video/dsrv-factory-stack-overview-1080p.mp4](assets/video/dsrv-factory-stack-overview-1080p.mp4)
+- **Architecture & Chapters:** [docs/FACTORY-STACK.md](docs/FACTORY-STACK.md)
+- **Organization Profile:** [profile/README.md](profile/README.md)
+
 ## Core platforms
 
 ### DSRV Stability
